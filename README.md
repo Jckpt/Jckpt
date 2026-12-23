@@ -7,5 +7,5 @@
 
 <h4>Klisha</h4>
 <p>Browser extension that lets you pick a video on a website, clip it, compress it and download it</p>
-<p>Technologies: TypeScript, Mediabunny, WebCodecs, UI SDK</p>
+<p>Technologies: TypeScript, UI SDK, Mediabunny</p>
 <a href="https://github.com/Jckpt/klisha">Source code</a>
