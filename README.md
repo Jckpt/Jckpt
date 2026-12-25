@@ -6,6 +6,6 @@
 <a href="https://chromewebstore.google.com/detail/afinpfknmmcbkmbgjcoljffonbmkccnl?hl=en">Chrome Web Store</a> | <a href="https://addons.mozilla.org/en-US/firefox/addon/kitch/">Firefox Add-ons</a> | <a href="https://github.com/Jckpt/kitch">Source code</a>
 
 <h4>Klisha</h4>
-<p>Browser extension for clipping, compressing and downloading videos straight from websites</p>
+<p>Clip, compress, download videos from websites</p>
 <p>Technologies: TypeScript, UI SDK, Mediabunny</p>
 <a href="https://github.com/Jckpt/klisha">Source code</a>
